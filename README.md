@@ -4,6 +4,8 @@
 
 用 pandas 把兩份模擬成績表（50 人高一簡體表 / 136 人香港中四繁體表）跑成全級與各班統計，並自動輸出圖表與 Excel 分析檔的完整案例。三個 Jupyter notebook 全部可直接執行，已附執行後的輸出。
 
+> **版本分支**：`main` = 修正後的可執行整理版（本分支）；`master` = **原始未修改版**，直接來自 Google Drive 原目錄、一行未改（含 `out/` 原始產出）。想看實際改了哪些行：`git diff master main -- notebooks`
+
 ## 快速開始
 
 ```bash
@@ -86,6 +88,8 @@ $env:SUBJECT_NO=3; jupyter nbconvert --to notebook --execute --inplace notebooks
 **Language / 語言**：[中文](#)（above）｜**English**（this section）
 
 A complete, runnable case study: two mock gradebooks (a 50-student Form-4 sheet with Simplified-Chinese headers, and a 136-student Hong Kong S4 sheet with Traditional-Chinese headers) analysed with pandas — whole-grade and per-class statistics, charts, and Excel reports, all produced automatically.
+
+> **Branches**: `main` = the fixed, runnable edition (this branch); `master` = the **untouched original snapshot**, copied verbatim from the Google Drive folder (including the original `out/` artefacts). See the actual diff with `git diff master main -- notebooks`.
 
 ## Quick start
 
