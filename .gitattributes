@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.ipynb text eol=lf linguist-detectable=false
+*.xlsx binary
+*.png binary
